@@ -180,14 +180,8 @@
 <body>
   <div class="container">
     <header>
-      <div class="badge-row">
-        <span class="badge">Controlled Access · DUA Required</span>
-        <span class="badge badge-neutral">LASI-DAD Neuroimaging Sub-Study</span>
-        <span class="badge badge-neutral">BIDS NIfTI v1.0</span>
-      </div>
-      <h1>Harmonized Longitudinal Aging Study in India – Diagnostic Assessment of Dementia (LASI-DAD) Brain MRI Dataset</h1>
+      <h1>LASI-DAD Wave 2 MRI Dataset</h1>
       <p style="color: var(--muted); margin-bottom: 0;">
-        <strong>Study Consortium:</strong> University of Southern California (USC), All India Institute of Medical Sciences (AIIMS), and Partner Clinical Imaging Centers<br />
         <strong>Persistent Identifier (DOI):</strong>
         <a href="https://doi.org/10.xxxx/lasi-dad.mri.v1">https://doi.org/10.xxxx/lasi-dad.mri.v1</a>
       </p>
@@ -195,14 +189,6 @@
 
     <section aria-labelledby="citation-heading">
       <h2 id="citation-heading">Citation &amp; Dataset Metadata</h2>
-      <div class="meta-grid">
-        <div><strong>Release Version:</strong> v1.0 (November 2026)</div>
-        <div><strong>Imaging Standard:</strong> ADNI-3 Harmonized 3T Protocol</div>
-        <div><strong>File Format:</strong> Defaced BIDS NIfTI (<code>.nii.gz</code> + <code>.json</code>)</div>
-        <div><strong>Imaging Repository:</strong> XNAT Controlled Projects</div>
-        <div><strong>Linkage Key:</strong> Harmonized LASI-DAD Subject ID</div>
-        <div><strong>DUA Version:</strong> LASI-DAD-MRI-DUA-v1.0</div>
-      </div>
       <div class="cite-box">
         LASI-DAD Research Team. (2026). Harmonized Longitudinal Aging Study in India – Diagnostic Assessment of
         Dementia (LASI-DAD) Brain MRI Dataset (Version 1.0) [Data set]. https://doi.org/10.xxxx/lasi-dad.mri.v1
@@ -212,62 +198,16 @@
     <section aria-labelledby="overview-heading">
       <h2 id="overview-heading">Cohort &amp; Acquisition Overview</h2>
       <p>
-        The <strong>LASI-DAD MRI Sub-Study</strong> provides multi-site 3-Tesla structural, functional, and diffusion
-        neuroimaging data collected from older adults (aged 60+) across India as part of the Harmonized Diagnostic
-        Assessment of Dementia for the Longitudinal Aging Study in India (LASI-DAD). Acquisition sequences are
+        The LASI-DAD Wave 2 MRI sub-study collected multi-site 3-Tesla structural, diffusion and resting-state functional
+        MRI data from older adults (aged 60+) across India 11 sites. Acquisition sequences are
         harmonized with the Alzheimer’s Disease Neuroimaging Initiative (ADNI-3) protocol across participating
         clinical scanning centers to support cross-national dementia, vascular brain injury, and environmental aging
         research.
       </p>
       <p>
-        <strong>De-Identification &amp; Privacy Safeguards:</strong> All DICOM files have been converted to BIDS-compliant
-        NIfTI format with direct personal identifiers, institutional tags, and exact acquisition dates scrubbed from
-        headers. All 3D structural scans (T1w and T2-FLAIR) have been processed with a validated facial-feature
-        removal pipeline (<code>pydeface</code>) prior to repository ingestion.
+        <strong>De-Identification:</strong> All DICOM files have been converted to NIfTI format with direct personal identifiers
+        scrubbed from headers.
       </p>
-
-      <table>
-        <thead>
-          <tr>
-            <th>Imaging Modality / Release Tier</th>
-            <th>XNAT Project ID</th>
-            <th>Sequences &amp; File Contents</th>
-            <th>Access Level</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Protocol &amp; Sequence Documentation</strong></td>
-            <td><code>LASIDAD_META</code></td>
-            <td>Scanner harmonization tables, BIDS JSON templates, QC summary guide</td>
-            <td>Open Documentation</td>
-          </tr>
-          <tr>
-            <td><strong>Structural MRI (sMRI)</strong></td>
-            <td><code>LASIDAD_SMRI</code></td>
-            <td>Defaced 3D T1w MPRAGE &amp; 3D T2-FLAIR (<code>.nii.gz</code> + <code>.json</code>)</td>
-            <td>Controlled (DUA)</td>
-          </tr>
-          <tr>
-            <td><strong>Vascular &amp; Susceptibility (SWI / T2*)</strong></td>
-            <td><code>LASIDAD_SWI</code></td>
-            <td>Susceptibility-weighted / T2* GRE scans for microbleed/iron assessment (<code>.nii.gz</code> + <code>.json</code>)</td>
-            <td>Controlled (DUA)</td>
-          </tr>
-          <tr>
-            <td><strong>Diffusion MRI (dMRI)</strong></td>
-            <td><code>LASIDAD_DWI</code></td>
-            <td>Multi-shell / single-shell DWI (<code>.nii.gz</code>, <code>.bval</code>, <code>.bvec</code>, <code>.json</code>)</td>
-            <td>Controlled (DUA)</td>
-          </tr>
-          <tr>
-            <td><strong>Resting-State fMRI (rs-fMRI)</strong></td>
-            <td><code>LASIDAD_FMRI</code></td>
-            <td>Eyes-open resting-state BOLD EPI series + fieldmaps (<code>.nii.gz</code> + <code>.json</code>)</td>
-            <td>Controlled (DUA)</td>
-          </tr>
-        </tbody>
-      </table>
     </section>
 
     <section aria-labelledby="linkage-heading">
