@@ -187,22 +187,13 @@
       </p>
     </header>
 
-    <section aria-labelledby="citation-heading">
-      <h2 id="citation-heading">Citation &amp; Dataset Metadata</h2>
-      <div class="cite-box">
-        LASI-DAD Research Team. (2026). Harmonized Longitudinal Aging Study in India – Diagnostic Assessment of
-        Dementia (LASI-DAD) Brain MRI Dataset (Version 1.0) [Data set]. https://doi.org/10.xxxx/lasi-dad.mri.v1
-      </div>
-    </section>
-
     <section aria-labelledby="overview-heading">
       <h2 id="overview-heading">Cohort &amp; Acquisition Overview</h2>
       <p>
         The LASI-DAD Wave 2 MRI sub-study collected multi-site 3-Tesla structural, diffusion and resting-state functional
         MRI data from 638 older adults (aged 60+) across India 11 sites. Acquisition sequences are
-        harmonized with the Alzheimer’s Disease Neuroimaging Initiative (ADNI-3) protocol across participating
-        clinical scanning centers to support cross-national dementia, vascular brain injury, and environmental aging
-        research.
+        based on the ADNI-3/ADNI-4 protocols across participating
+        scanning centers.
       </p>
       <p>
         <strong>De-Identification:</strong> All DICOM files have been converted to NIfTI format with direct personal identifiers
@@ -213,9 +204,9 @@
     <section aria-labelledby="linkage-heading">
       <h2 id="linkage-heading">Linkage with LASI-DAD Cognitive, Clinical &amp; Exposure Data</h2>
       <p>
-        Neuroimaging files in XNAT are indexed using anonymized LASI-DAD participant identifiers so approved researchers
-        can link brain MRI phenotypes with cognitive battery scores, clinical consensus dementia diagnoses,
-        sociodemographic variables, and environmental exposure measures. Non-imaging survey and clinical variables are
+        Neuroimaging files are indexed using anonymized 6 digit MRI barcodes. Approved researchers
+        can link brain MRI data with LASI-DAD's cognitive battery scores, consensus dementia diagnoses,
+        sociodemographic variables, and environmental exposure measures. Non-imaging data are
         distributed separately through the official <a href="https://lasi-dad.org" target="_blank" rel="noopener noreferrer">LASI-DAD / Gateway to Global Aging Data Portal</a>
         under standard LASI-DAD data access procedures.
       </p>
@@ -223,26 +214,19 @@
 
     <section aria-labelledby="access-heading">
       <h2 id="access-heading">Step-by-Step Access Procedure</h2>
-      <div class="notice">
-        <strong>Controlled Access Policy:</strong> To protect participant privacy and uphold Indian and US
-        institutional ethics approvals, LASI-DAD MRI files are not available for anonymous bulk download. Access is
-        granted per modality tier following Data Access Committee review of a signed Data Use Agreement (DUA).
-      </div>
       <ol>
         <li>
-          <strong>Create an XNAT User Account:</strong> Register for an account on the
-          <a href="https://xnat.example.org" target="_blank" rel="noopener noreferrer">LASI-DAD XNAT Archive</a>
-          and record your exact <strong>XNAT username</strong>.
+          <strong>Create an Zenodo User Account:</strong> Sign up for an account on the
+          <a href="https://zenodo.org" target="_blank" rel="noopener noreferrer">Zenodo website</a>
+          and record your exact <strong>Zenodo username</strong>.
         </li>
         <li>
-          <strong>Submit the MRI Data Use Agreement (Below):</strong> Provide your institutional credentials, XNAT
-          username, intended research abstract, ethics/IRB status, and select the specific MRI modality projects
-          required for your analysis.
+          <strong>Submit the MRI Data Use Agreement (Below):</strong> Provide your institutional credentials, Zenodo
+          username, intended research abstract and select the specific MRI data required for your analysis.
         </li>
         <li>
-          <strong>Committee Review &amp; Provisioning:</strong> Applications are reviewed for scientific scope and DUA
-          compliance (typical turnaround: 5–10 business days). Upon approval, your XNAT account is added as a read-only
-          <strong>Collaborator</strong> on the approved modality project(s).
+          <strong>Review:</strong> Applications are reviewed for scientific scope. Upon approval, access to selected MRI data will be granted
+         via Zenodo.
         </li>
       </ol>
     </section>
@@ -338,13 +322,6 @@
       </form>
     </section>
 
-    <footer>
-      <p>
-        <strong>LASI-DAD Neuroimaging Data Governance:</strong> <a href="mailto:lasidad-mri-access@example.org">lasidad-mri-access@example.org</a><br />
-        <strong>Funding Acknowledgment:</strong> Supported by the National Institute on Aging (NIA / NIH) and collaborating institutions.<br />
-        <strong>Release History:</strong> v1.0 (November 2026) — Initial BIDS NIfTI release of harmonized 3T structural, SWI, diffusion, and resting-state fMRI sequences.
-      </p>
-    </footer>
   </div>
 </body>
 </html>
